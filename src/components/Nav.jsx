@@ -29,13 +29,11 @@ function Nav() {
   useEffect(() => {
     const savedthemecolor = sessionStorage.getItem("--bg-color");
     if (savedthemecolor) {
-      setThemecolor(savedthemecolor);
       document.documentElement.style.setProperty("--bg-color", savedthemecolor);
     }
 
     const savedtextcolor = sessionStorage.getItem("--text-color");
     if (savedtextcolor) {
-      setTextcolor(savedtextcolor);
       document.documentElement.style.setProperty(
         "--text-color",
         savedtextcolor,
